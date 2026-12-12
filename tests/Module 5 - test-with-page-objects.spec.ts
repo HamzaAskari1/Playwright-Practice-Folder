@@ -21,5 +21,4 @@ test('Submit using the grid', async ({ page }) => {
     await pom.navigateTo.datePickerPage()
     await pom.datepickerPage.selectDateFromCurrent(5)
     await pom.datepickerPage.selectDateRange(5, 10)
-
 })
