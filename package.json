@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "mod3-chrome": "npx playwright test Module-3.spec.ts --project=chromium"
+  },
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {

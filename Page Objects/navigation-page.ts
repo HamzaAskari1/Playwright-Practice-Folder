@@ -4,16 +4,16 @@ import { step } from '../helpers/test-step-decorator';
 export class NavigationPage {
 
     private readonly page: Page
-    readonly FormLayouts: Locator
-
+   
     constructor(page: Page) {
         this.page = page
-        this.FormLayouts = page.getByText('Form Layouts')
+        
     }
 @step
     async formLayoutsPage() {
+        const FormLayouts = this.page.getByText('Form Layouts')
         await this.selectGroupMenueItem('Forms')
-        await this.FormLayouts.click()
+        await FormLayouts.click()
     }
 @step
     async datePickerPage() {
